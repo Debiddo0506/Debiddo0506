@@ -8,8 +8,9 @@ I build developer tools for **AI coding agents**, **deterministic verification**
 
 #### [**paper-library-kit (`plk`)**](https://github.com/Debiddo0506/paper-library-kit) — Zero-Hallucination Literature Knowledge Graph & MCP Server
 
+[![Release](https://img.shields.io/github/v/release/Debiddo0506/paper-library-kit)](https://github.com/Debiddo0506/paper-library-kit/releases)
 [![PyPI](https://img.shields.io/pypi/v/paper-library-kit.svg)](https://pypi.org/project/paper-library-kit/)
-[![Downloads](https://static.pepy.tech/badge/paper-library-kit/month)](https://pepy.tech/project/paper-library-kit)
+[![MCP Registry](https://img.shields.io/badge/MCP_Registry-Official-blue.svg)](https://registry.modelcontextprotocol.io/v0.1/servers?search=paper-library-kit)
 [![Glama MCP Server](https://glama.ai/mcp/servers/Debiddo0506/paper-library-kit/badges/score.svg)](https://glama.ai/mcp/servers/Debiddo0506/paper-library-kit)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/Debiddo0506/paper-library-kit/blob/main/LICENSE)
 
